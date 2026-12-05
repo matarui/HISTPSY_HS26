@@ -33,7 +33,7 @@ Sessions take place Tuesdays, 8.15-9.45, Kollegienhaus, Aula 033.
 | 7 | 17.11.2026 | [Psychotherapy research](presentations/HISTPSY_session7_psychotherapy_research.pdf) | Tisdall |  [Braakmann (2015)](https://adam.unibas.ch/go/fold/2280220) |
 | 8 | 24.11.2026 | [Psychological testing](presentations/HISTPSY_session8_psychological_testing.pdf) | Tisdall |  [Wasserman (2012)](https://adam.unibas.ch/go/fold/2280220) |
 | 9 | 01.12.2026 | [Decision science](presentations/HISTPSY_session9_decision_science.pdf) | Tisdall | [Newell et al. (2022)](https://adam.unibas.ch/go/fold/2280220) |
-|10 | 08.12.2026 | [What kind of science is psychology? (revisited)](index.html) | Tisdall | [Ball (2012)](https://adam.unibas.ch/go/fold/2280220) |
+|10 | 08.12.2026 | [What kind of science is psychology? (revisited)](presentations/HISTPSY_session10_what_kind_of_science_revisited.pdf) | Tisdall | [Ball (2012)](https://adam.unibas.ch/go/fold/2280220) |
 |11 | 15.12.2026 | Exam (see below) | | 
 :::
 
